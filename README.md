@@ -58,5 +58,5 @@ END
 1. **Why should the comparison use `>=` instead of `>`?**
    * Using `>` (greater than) would fail when a learner studies the exact target amount (e.g., 60 out of 60 minutes), unfairly telling them they missed their goal. Using `>=` (greater than or equal to) ensures hitting the exact target counts as a success.
 2. **Can you describe the entire algorithm without mentioning Python?**
-   * Yes. An algorithm is just the logical steps to solve a problem, so it can be written in plain English or pseudocode and later translated into any programming language (like Python, JavaScript, or C++).
+   * Yes.
  
