@@ -1,4 +1,4 @@
-# Day 3: Pseudocode & Tracing 
+# Day 3: Sequencing and pseudocode
 ##  Completion Evidence
 ```text
 START
