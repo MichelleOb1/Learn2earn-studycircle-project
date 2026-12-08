@@ -1,0 +1,12 @@
+ def calculate_fare(fare_per_person, passengers):
+    if passengers < 1:
+        return "Invalid passenger count. Please enter at least 1 passenger."
+    elif fare_per_person <= 0:
+        return "Fare per person must be greater than 0."
+    else:
+        return fare_per_person * passengers
+
+# Testing 3 table cases:
+print("Normal Case:", calculate_fare(500, 3))    # Output: 1500
+print("Edge Case:", calculate_fare(500, 1))      # Output: 500
+print("Invalid Case:", calculate_fare(500, -2))  # Output: Invalid passenger count...
