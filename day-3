@@ -1,0 +1,9 @@
+ def check_study_goal(study_minutes, target_minutes):
+    if study_minutes >= target_minutes:
+        print("Target met! Great job.")
+    else:
+        print("Keep practising to reach your goal.")
+
+# Testing 2 traced examples:
+check_study_goal(35, 60)  # Output: Keep practising to reach your goal.
+check_study_goal(60, 60)  # Output: Target met! Great job.
